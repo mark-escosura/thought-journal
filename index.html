@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; connect-src 'none'">
+<meta name="referrer" content="no-referrer"><meta name="robots" content="noindex">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Unsaid">
+<meta name="theme-color" content="#0b0b0f">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png"><link rel="apple-touch-icon" sizes="180x180" href="icons/icon-180.png"><link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css"><title>Unsaid</title></head><body>
+<header><div class="av sm">ME</div><h1 class="wm">Unsaid</h1>
+<button id="searchToggle" class="icon" aria-label="Search"><svg class="st" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button>
+<button id="menuBtn" class="icon" aria-label="Menu"><svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg></button>
+<div id="hmenu" class="menu" hidden><button id="backup"><svg class="st" viewBox="0 0 24 24"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>Backup</button><button id="restoreBtn"><svg class="st" viewBox="0 0 24 24"><path d="M12 15V4m-5 5 5-5 5 5M5 20h14"/></svg>Restore</button></div>
+<input type="file" id="restore" accept="application/json,.json" hidden></header>
+<div id="searchBar" hidden><input id="search" type="search" placeholder="Search posts"></div>
+<main>
+<form id="form" class="card"><div class="av">ME</div><div class="cbody">
+<textarea id="text" placeholder="What's on your mind?" rows="2" maxlength="2000"></textarea>
+<div id="moods" hidden></div>
+<div class="crow"><button type="button" id="moodBtn" class="chip">＋ Mood</button><span class="sp"></span>
+<span id="count">0</span><button type="button" id="cancel" class="ghost" hidden>Cancel</button><button id="save" class="post" disabled>Post</button></div></div></form>
+<p id="status"></p><ul id="list"></ul></main>
+<script src="app.js"></script></body></html>
