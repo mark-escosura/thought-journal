@@ -16,8 +16,10 @@
 <main>
 <form id="form" class="card"><div class="av">ME</div><div class="cbody">
 <textarea id="text" placeholder="What's on your mind?" rows="2" maxlength="2000"></textarea>
+<div id="voicePreview" hidden></div>
+<div id="voiceNote" role="status" hidden></div>
 <div id="moods" hidden></div>
 <div class="crow"><button type="button" id="moodBtn" class="chip">＋ Mood</button><span class="sp"></span>
-<span id="count">0</span><button type="button" id="cancel" class="ghost" hidden>Cancel</button><button id="save" class="post" disabled>Post</button></div></div></form>
+<span id="count">0</span><button type="button" id="mic" class="icon" aria-label="Start dictation" aria-pressed="false" hidden><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21m-3 0h6"/></svg></button><span id="editBreak" hidden aria-hidden="true"></span><button type="button" id="cancel" class="ghost" hidden>Cancel</button><button id="save" class="post" disabled>Post</button></div></div></form>
 <p id="status"></p><ul id="list"></ul></main>
 <script src="app.js"></script></body></html>
